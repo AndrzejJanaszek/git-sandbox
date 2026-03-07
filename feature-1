@@ -1,4 +1,4 @@
-Mock dependency = new Mock();
+Dependency dependency = new Dependency();
 
 feature1(){
     use dependency;
