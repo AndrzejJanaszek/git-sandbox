@@ -1,0 +1,8 @@
+Mock dependency = new Mock();
+
+feature1(){
+    use dependency;
+    // code 
+
+    return;
+}
