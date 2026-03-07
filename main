@@ -1,3 +1,5 @@
 main(){
+    Mock f =new f();
+
     return;
 }
