@@ -1,5 +1,5 @@
 main(){
-    Mock f =new f();
+    FeatureA f1 = new FeatureA();
 
     return;
 }
